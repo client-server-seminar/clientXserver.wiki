@@ -9,7 +9,7 @@ Content-Type: application/json
 ```
 
 ## Response Body
-```
+```json
 {
     "status": 200,
     "success": true,
