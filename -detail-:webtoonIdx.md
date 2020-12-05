@@ -1,0 +1,1 @@
+Detail API 명세서
