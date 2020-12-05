@@ -3,7 +3,7 @@ Welcome to the clientXserver wiki!
 # BaseURI: https://xxx.xx.xx.xx:3000
 
 ## Main
- - [/main/top]()
+ - [/main/top](https://github.com/client-server-seminar/clientXserver/wiki/%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B0%B0%EB%84%88)
  - [/main/:day]()
 
 ## Detail
