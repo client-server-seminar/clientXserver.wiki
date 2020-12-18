@@ -14,14 +14,12 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "배너 조회 성공",
-    "data": [
-      {
-        "thumbnail": "http://imageURI",
-        "title": "제목",
-        "author": "작가이름",
-      },
-    ]
+    "message": "get top success",
+    "data": {
+        "thumbnail": "https://github.com/client-server-seminar/clientxserver/blob/main/images/optimize.jpeg",
+        "title": "포커페이스 진",
+        "author": "장미나",
+      }
 }
 ```
 #### 실패
@@ -29,6 +27,6 @@ Content-Type: application/json
 {
     "status": 500,
     "success": false,
-    "message": "배너 조회 실패"
+    "message": "get top fail"
 }
 ```
