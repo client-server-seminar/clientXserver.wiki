@@ -1,7 +1,7 @@
 ## [GET] 회차별 조회
 |메소드|경로|
 |---|---|
-|GET|/detail/:webtoonIdx|
+|GET|/detail|
 
 ## Request Header
 ```
@@ -13,22 +13,38 @@ Content-Type: application/json
 {
     "status": 200,
     "success": true,
-    "message": "회차별 조회 성공.",
+    "message": "get list success",
     "data": [
-      {
-        "thumbnail": "http://imageURI",
-        "episodeNum": 1,
-        "title": "제목1",
-        "rate": 9.5,
-        "updatedAt": "2020.10.23"
-      },
-      {
-        "thumbnail": "http://imageURI",
-        "episodeNum": 2,
-        "title": "제목2",
-        "rate": 9.0,
-        "updatedAt": "2020.10.25"
-      },
+        {
+            "thumbnailImageUrl": "https://github.com/client-server-seminar/clientXserver/blob/main/images/optimize.jpeg",
+            "num": 1,
+            "title": "제목"
+        },
+        {
+            "thumbnailImageUrl": "https://github.com/client-server-seminar/clientXserver/blob/main/images/optimize.jpeg",
+            "num": 2,
+            "title": "제목"
+        },
+        {
+            "thumbnailImageUrl": "https://github.com/client-server-seminar/clientXserver/blob/main/images/optimize.jpeg",
+            "num": 3,
+            "title": "제목"
+        },
+        {
+            "thumbnailImageUrl": "https://github.com/client-server-seminar/clientXserver/blob/main/images/optimize.jpeg",
+            "num": 4,
+            "title": "제목"
+        },
+        {
+            "thumbnailImageUrl": "https://github.com/client-server-seminar/clientXserver/blob/main/images/optimize.jpeg",
+            "num": 5,
+            "title": "제목"
+        },
+        {
+            "thumbnailImageUrl": "https://github.com/client-server-seminar/clientXserver/blob/main/images/optimize.jpeg",
+            "num": 6,
+            "title": "제목"
+        }
     ]
 }
 ```
