@@ -1,6 +1,6 @@
 Welcome to the clientXserver wiki!
 
-# BaseURI: https://xxx.xx.xx.xx:3000
+# BaseURI: https://3.35.26.11:3000
 
 ## Main
  - [/main/top](https://github.com/client-server-seminar/clientXserver/wiki/%5BGET%5D-%EB%A9%94%EC%9D%B8%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%B0%B0%EB%84%88)
